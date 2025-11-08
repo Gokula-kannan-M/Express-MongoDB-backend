@@ -2,7 +2,7 @@ import express from "express";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import rateLimit from "express-rate-limit";
-import profiles from "../models/profiles.js";
+import profiles from "../models/profile.js";
 
 const router = express.Router();
 
